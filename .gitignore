@@ -1,0 +1,30 @@
+
+# Python environment and cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Private environment variables
+.env
+.env.*
+!.env.example
+
+# Frontend dependencies and builds
+node_modules/
+dist/
+
+# Local databases and user uploads
+*.db
+*.sqlite
+*.sqlite3
+backend/uploads/
+
+# Training outputs and datasets
+runs/
+datasets/
+ai/weights/*.pt
+
+# Logs and temporary files
+*.log
+*.tmp

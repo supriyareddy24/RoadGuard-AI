@@ -1,0 +1,18 @@
+# Trained YOLO model weights (place best.pt in weights/ locally, never commit large binaries)
+*.pt
+*.pth
+*.onnx
+*.engine
+weights/*
+!weights/.gitkeep
+
+# Datasets and training outputs (keep in Google Colab)
+datasets/
+runs/
+*.zip
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
